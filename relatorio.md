@@ -1,7 +1,11 @@
 # Storytelling com dados — Grupo [XX]
 
 ## 1. Identificação
-- **Membros:** [Nome 1 (matrícula)], [Nome 2 (matrícula)], [Nome 3 (matrícula)]
+- **Membros:**
+  * Guilherme da Silva Pereira
+  * Luiggy Augusto Lima Alves
+  * Mariana Ramos André Simões
+  * Vithor Júnior da Encarnação Vitório
 - **Tema da base:** Produção científica brasileira em Análise de Redes Sociais — Anais do BraSNAM (2012–2026, 378 artigos válidos e 1.398 autorias).
 - **Houve ampliação da base?** Não. Utilizamos integralmente a base coletada na Fase 1 (`artigos.csv`, `autores.csv`, textos completos em `data/raw/txt/` e `validacao_temas_manual.csv`), derivando apenas variáveis internas dos próprios textos completos (extensão em palavras e idioma do título).
 - **Link do vídeo (não listado):** [Inserir link do YouTube não listado após a gravação]
