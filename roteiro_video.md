@@ -1,82 +1,141 @@
-# Roteiro do Vídeo — Como descentralizar a pesquisa no BraSNAM?
+# Roteiro do Vídeo: Como descentralizar a pesquisa no BraSNAM?
 
-- **Duração alvo:** ~5 minutos (cerca de 680 palavras faladas em ritmo natural de ~135 palavras/min)
-- **Público / Persona:** Helena, coordenadora do BraSNAM (linguagem clara, não técnica, sem código nem tabelas cruas na tela)
-- **Visuais:** Todos os 6 gráficos gerados em código no `notebooks/02_modelagem.ipynb` e salvos em `figures/`
-- **Áudio:** Apenas 1 narrador (câmera opcional); música de fundo opcional somente livre de direitos (ex.: Biblioteca de Áudio do YouTube); legendas recomendadas.
+- **Duração alvo:** cerca de 5 minutos (aproximadamente 680 palavras faladas em ritmo natural de ~135 palavras/min)
+- **Estrutura:** 12 slides cobrindo integralmente os 4 atos da especificação (Contexto, Tensão, Resolução com modelo supervisionado e Desfecho com ações e limitações)
+- **Público / Persona:** Helena, coordenadora da próxima edição do BraSNAM (perfil não técnico em ciência de dados; tempo e orçamento limitados na comissão organizadora; precisa decidir onde investir esforços de divulgação, convites, bolsas e chamadas colaborativas para tornar o evento realmente nacional)
+- **Visuais:** Todos os 6 gráficos limpos gerados em `notebooks/02_modelagem.ipynb` (célula 13) e salvos em `figures/`, combinados com slides curtos de apoio (sem código, sem tabelas cruas e sem nomes de autores individuais)
+- **Áudio:** Apenas 1 narrador (câmera opcional no canto); música de fundo opcional somente livre de direitos (ex.: Biblioteca de Áudio do YouTube); legendas recomendadas.
 
 ---
 
-## Ato 1 — Gancho (`0:00 – 0:30`)
+## Slide 1: Abertura (`0:00 a 0:08`)
 
-**Tela:** `figures/fig01_concentracao_sudeste.png` (zoom suave na linha vermelha do Sudeste subindo de 57% para 76%)
+**Tela:** Slide de título limpo: *"Como descentralizar a pesquisa no BraSNAM?"* com subtítulo *"Evidências de 15 edições (2012 a 2026)"*.
 
 **Narração:**
-> Helena, o BraSNAM carrega "Brasil" no nome e já soma quinze edições reunindo quem pesquisa redes sociais no país. Só que, quando olhamos os 378 artigos publicados entre 2012 e 2026, aparece um dado incômodo: em vez de se espalhar pelo país, o evento ficou mais concentrado. A fatia de autorias do Sudeste saltou de 57% nos primeiros cinco anos para 76% nas edições mais recentes. Se o objetivo da coordenação é tornar o BraSNAM de fato nacional, onde vale concentrar os esforços?
+> Olá! Seja bem-vindo ao vídeo da nossa equipe sobre a distribuição regional da pesquisa no BraSNAM e como ajudar a tornar o evento mais nacional.
 
 ---
 
-## Ato 2 — Contexto (`0:30 – 2:00`)
+## Slide 2: O que é o BraSNAM? (`0:08 a 0:30`)
 
-### Cena 2A — O retrato desigual das regiões (`0:30 – 1:20`)
+**Tela:** 3 tópicos curtos de contexto:
+- Workshop Brasileiro de Análise e Mineração de Redes Sociais (SBC).
+- 15 edições reunindo pesquisadores sobre política, saúde, desinformação, educação e ciência.
+- Suposição natural: com "Brasil" no nome, o evento deveria estar cada vez mais espalhado pelo país.
+
+**Narração:**
+> Antes dos números, um pouco de contexto. O BraSNAM é o Workshop Brasileiro de Análise e Mineração de Redes Sociais, um evento anual da Sociedade Brasileira de Computação que há quinze edições reúne quem estuda redes sociais no país. A suposição natural é que, com "Brasil" no nome, ele estivesse ficando cada vez mais distribuído por todas as regiões.
+
+---
+
+## Slide 3: Quem Decide, Pergunta e Dados (`0:30 a 1:12`)
+
+**Tela:** 4 blocos visuais curtos (sem texto corrido):
+- **A Persona (Helena):** Coordenadora da próxima edição do BraSNAM. Tem tempo e orçamento limitados e quer atrair pesquisas de todo o país.
+- **Pergunta Central:** Quais características de um artigo estão ligadas à participação de fora do Sudeste?
+- **Dados Analisados:** 378 artigos válidos, 1.398 autorias, 118 instituições (2012 a 2026, SBC OpenLib).
+- **O que está em jogo:** Decidir onde focar divulgação, convites, bolsas e incentivo a parcerias.
+
+**Narração:**
+> Pensamos nessa história para a Helena, coordenadora da próxima edição do BraSNAM. Ela quer que o evento seja de fato nacional, mas a comissão organizadora tem tempo e orçamento limitados. Helena precisa escolher bem onde investir energia: divulgação, convites, bolsas ou incentivo a parcerias. Para ajudar nessa decisão, fizemos uma pergunta direta: quais características de um artigo do BraSNAM estão ligadas à participação de fora do Sudeste? Analisamos 378 artigos válidos, 1.398 autorias e 118 instituições entre 2012 e 2026.
+
+---
+
+## Slide 4: Hipótese Inicial (`1:12 a 1:24`)
+
+**Tela:** Cartão limpo com a hipótese:
+- *"Com 15 edições e expansão das universidades no país, a participação fora do Sudeste deve ter crescido."*
+- O que esperávamos: Sudeste menos dominante e outras regiões ganhando espaço.
+
+**Narração:**
+> Nossa hipótese inicial era simples: com o crescimento da computação no Brasil nesses quinze anos, esperávamos ver as outras regiões ganhando espaço e o Sudeste perdendo concentração.
+
+---
+
+## Slide 5: Primeira Descoberta (`1:24 a 1:46`)
+
+**Tela:** `figures/fig01_concentracao_sudeste.png` (linha laranja do Sudeste subindo de 57% para 76%)
+
+**Narração:**
+> Quando montamos o primeiro gráfico, veio a surpresa: aconteceu o oposto. O BraSNAM ficou mais concentrado. As autorias do Sudeste saltaram de 57% nos primeiros cinco anos para 76% nas edições recentes, enquanto o Nordeste caiu pela metade, de 29% para 14%.
+
+---
+
+## Slide 6: Confirmando o Resultado (`1:46 a 2:12`)
 
 **Tela:** `figures/fig02_desigualdade_regioes.png`
 
 **Narração:**
-> Para responder com evidências, analisamos todas as 1.398 autorias e padronizamos 118 instituições presentes nos anais. O retrato geral mostra o tamanho do desafio: quase dois em cada três artigos — 64% — são produzidos exclusivamente no Sudeste, liderados por Minas Gerais, Rio de Janeiro e São Paulo. Apenas um em cada três artigos, 33%, conta com pelo menos um pesquisador de fora do Sudeste. O Nordeste aparece em 20% dos trabalhos, mas caiu pela metade ao longo da última década; já Norte, Centro-Oeste e Sul ficam entre 4% e 6% cada. E cinco estados brasileiros — Amapá, Rondônia, Roraima, Rio Grande do Norte e Sergipe — nunca tiveram um único artigo publicado no evento.
+> Por artigo, esse quadro se confirma. Sessenta e quatro por cento são feitos só no Sudeste, liderados por Minas Gerais, Rio de Janeiro e São Paulo. Apenas um em cada três, 33%, inclui algum autor de fora. Norte, Centro-Oeste e Sul ficam entre 4% e 6% cada, e cinco estados nunca publicaram: Amapá, Rondônia, Roraima, Rio Grande do Norte e Sergipe.
 
-### Cena 2B — O papel das parcerias entre instituições (`1:20 – 2:00`)
+---
+
+## Slide 7: Primeira Pista: Parcerias entre Instituições (`2:12 a 2:42`)
 
 **Tela:** `figures/fig03_colaboracao_instituicoes.png`
 
 **Narração:**
-> Mas quando cruzamos esses dados com a forma como os artigos são feitos, surge uma pista muito forte. Setenta e um por cento dos artigos do BraSNAM nascem dentro de uma única instituição — e, nesse grupo, só 27% têm participação fora do Sudeste. Quando duas instituições colaboram, essa taxa sobe para 44%. E quando três ou mais instituições trabalham juntas, ela salta para 63% — mais que o dobro! Um agrupamento automático dos artigos confirmou esse mesmo padrão: enquanto trabalhos locais de laboratório único têm 29% de presença fora do Sudeste, os consórcios colaborativos chegam a 45%.
+> Fomos então investigar o que diferencia os artigos com presença fora do Sudeste. Setenta e um por cento nascem em uma única instituição, onde só 27% incluem outras regiões. Com duas instituições, sobe para 44%. Com três ou mais, chega a 63%, mais que o dobro. Um agrupamento automático confirmou a tendência: laboratórios únicos têm 29% fora do Sudeste, contra 45% em consórcios colaborativos.
 
 ---
 
-## Ato 3 — Tensão (`2:00 – 2:45`)
+## Slide 8: Segunda Pista: A Tensão dos Temas (`2:42 a 3:10`)
 
 **Tela:** `figures/fig04_temas_e_concentracao.png`
 
 **Narração:**
-> Só que tem um segundo lado nessa história — e ele ajuda a explicar por que a concentração aumentou. Classificamos os artigos em dez grandes temas de pesquisa, conferindo a regra manualmente com 92% de acerto. O resultado surpreende: os temas que mais cresceram nos últimos anos no BraSNAM — Política e eleições, e Saúde — estão entre os mais concentrados no eixo Minas–Rio–São Paulo, com apenas 25% a 26% de participação fora do Sudeste. Já temas como Educação têm 67% de presença fora do Sudeste, mas perderam espaço nas edições recentes. Ou seja: a agenda do evento cresceu justamente onde as outras regiões estão menos presentes.
+> Classificamos também dez grandes temas, com 92% de acerto na checagem manual. Os temas que mais cresceram, Política e eleições e Saúde, têm só 25% a 26% de participação fora do Sudeste. Já Educação chega a 67%, mas perdeu espaço recentemente. A agenda cresceu justamente onde outras regiões aparecem menos.
 
 ---
 
-## Ato 4 — Resolução (`2:45 – 4:15`)
-
-### Cena 4A — O modelo supervisionado como resposta (`2:45 – 3:30`)
+## Slide 9: Testando Tudo Junto com Modelos (`3:10 a 3:50`)
 
 **Tela:** `figures/fig05_comparacao_modelos.png`
 
 **Narração:**
-> Até aqui vimos pistas isoladas. Para saber o que realmente pesa quando colocamos tudo junto — colaboração, tamanho da equipe, formato do artigo e temas —, treinamos dois modelos de aprendizado de máquina para prever se um artigo tem participação fora do Sudeste, **sem mostrar ao modelo nenhum dado geográfico**: nem estado, nem região, nem nome da universidade.
->
-> Comparamos uma Regressão Logística e uma Floresta Aleatória — o Random Forest — contra um chute simples de referência que sempre aposta na maioria. Como apenas um terço dos artigos tem participação fora do Sudeste, esse chute até acerta 67% no geral, mas falha completamente em encontrar artigos de fora do Sudeste — nota zero no equilíbrio entre acerto e cobertura. Já o Random Forest superou tanto a referência quanto a Regressão Logística: ao comparar um artigo com presença fora do Sudeste e outro só do Sudeste, ele identifica corretamente qual é qual em **cerca de 2 a cada 3 pares (66,3%)**, acertando mais da metade dos artigos que sinaliza.
+> Para responder de forma rigorosa à pergunta de Helena, treinamos dois modelos de aprendizado de máquina juntando colaboração, equipe, formato e tema, sem mostrar nenhum dado geográfico: nada de estado, região ou universidade. Sempre testamos em artigos que o modelo não tinha visto antes, para poder confiar no resultado. Comparamos Regressão Logística e Random Forest contra um chute na maioria, que acerta 67% no geral mas zera ao buscar outras regiões. O Random Forest venceu: comparando pares de artigos, ele acerta qual tem presença fora do Sudeste em cerca de dois a cada três pares, 66,2%. Quando sinaliza um artigo, acerta pouco mais da metade, 52%, capturando quase metade de todos os trabalhos fora do Sudeste.
 
-### Cena 4B — O que mais pesa no modelo (`3:30 – 4:15`)
+---
+
+## Slide 10: O que Mais Pesa e Onde o Modelo Erra (`3:50 a 4:16`)
 
 **Tela:** `figures/fig06_fatores_importancia.png`
 
 **Narração:**
-> E o que o modelo revelou como mais decisivo? Em primeiro lugar, a estrutura da equipe: laboratórios grandes e artigos longos produzidos dentro de uma única instituição puxam fortemente para a concentração no Sudeste. Na direção oposta, o sinal positivo mais forte é a **colaboração entre múltiplas instituições**, seguida pelo tema **Educação** e por **Sociedade e cidades**. Também vimos onde o modelo erra — e os erros fazem sentido: ele se confunde principalmente quando duas universidades do próprio Sudeste publicam juntas, ou quando um grupo forte do Nordeste ou do Norte publica sozinho.
+> E o que mais pesou? Puxando para o Sudeste, equipes grandes e artigos longos de um único laboratório. Na direção oposta, o maior sinal fora do Sudeste é a colaboração entre várias instituições, seguida por Educação e Sociedade e cidades. Até os erros fazem sentido: duas universidades do Sudeste publicando juntas, ou um grupo forte do Nordeste ou do Norte publicando sozinho.
 
 ---
 
-## Ato 5 — Desfecho: Ações para Helena e Limitações (`4:15 – 5:00`)
+## Slide 11: Por que Isso Importa? Ações para Helena (`4:16 a 4:40`)
 
-**Tela:** `figures/fig06_fatores_importancia.png` (ou cartão limpo final com os 3 tópicos de ação + aviso de cautela)
+**Tela:** 3 frentes práticas curtas para Helena:
+1. **Estimular redes entre instituições** (painéis integrados, desafios com bases abertas, trilhas conjuntas).
+2. **Convidar grupos fora do Sudeste nos temas em alta** (Política, Saúde e Desinformação), sem abandonar Educação e Sociedade.
+3. **Buscar ativamente os 5 estados ausentes** (divulgação direta, editais e bolsas).
 
 **Narração:**
-> O que Helena pode fazer com isso na prática? Três frentes claras: primeiro, **estimular redes interinstitucionais** — como painéis de integração, desafios com bases compartilhadas ou trilhas que conectem grupos de diferentes regiões. Segundo, **levar convites e divulgação ativa para fora do Sudeste nos temas em alta**, como Política, Saúde e Desinformação, sem deixar temas como Educação e Sociedade perderem espaço. E terceiro, **mapear e convidar diretamente pesquisadores dos estados hoje ausentes**, apoiando a participação em editais e bolsas de viagem.
->
-> Tudo isso com uma cautela essencial: **associação não é causalidade**. Nosso modelo explica parte relevante do padrão, mas não tudo — fatores fora da base, como financiamento, cidade-sede de cada edição e artigos que foram submetidos mas não aceitos, também importam. Ainda assim, os dados mostram um caminho claro: descentralizar o BraSNAM passa menos por esperar submissões isoladas e muito mais por construir pontes entre instituições e ampliar a diversidade temática do evento.
+> Com tempo e orçamento limitados, onde Helena deve focar primeiro? Em três frentes diretas. Primeiro, incentivar redes entre instituições, com painéis integrados e desafios com bases abertas. Segundo, levar convites ativos para fora do Sudeste nos temas em alta, como Política, Saúde e Desinformação, sem deixar Educação e Sociedade perderem espaço. E terceiro, buscar diretamente pesquisadores dos cinco estados ausentes com divulgação dirigida e bolsas.
+
+---
+
+## Slide 12: Limitações, Próximos Passos e Resumo Final (`4:40 a 5:05`)
+
+**Tela:** Dois blocos limpos (Cautela/Próximos Passos + 3 pontos de Resumo Final):
+- **Cautela e próximos passos:** associação não é causalidade; ampliar com cidade-sede, financiamento e artigos não aceitos.
+- **Resumo final:**
+  1. Em 15 anos, o BraSNAM ficou mais concentrado no Sudeste.
+  2. Colaboração entre instituições e temas como Educação concentram o maior sinal fora do Sudeste.
+  3. Nacionalizar o evento exige construir pontes ativas, não só esperar submissões isoladas.
+
+**Narração:**
+> Tudo com um cuidado importante: associação não é causalidade. Como próximos passos, vale incluir cidade-sede de cada edição, financiamento e artigos submetidos que não foram aceitos. Em resumo: em quinze anos o BraSNAM ficou mais concentrado no Sudeste, o modelo confirma sem ver geografia que colaboração e diversidade temática são os sinais mais fortes de descentralização, e o caminho para Helena é construir pontes ativas entre instituições. Obrigado por assistir e até a próxima!
 
 ---
 
 ## Checklist rápido antes de subir no YouTube
 - [ ] Conferir que **nenhum trecho de código ou tabela crua** aparece na tela.
-- [ ] Usar apenas os gráficos limpos da pasta `figures/` (sem nomes de autores individuais).
+- [ ] Usar apenas os 6 gráficos limpos de `figures/` e slides com tópicos curtos (sem nomes de autores individuais).
 - [ ] Revisar se a duração ficou próxima de 5 minutos (4:30 a 5:30).
 - [ ] Publicar como **Não listado** no YouTube e colar o link na Seção 1 do `relatorio.md`.
 - [ ] Ativar/revisar legendas em português.

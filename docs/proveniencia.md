@@ -6,7 +6,7 @@
   - `artigos.csv` (380 registros: `id_artigo`, `titulo`, `ano`).
   - `autores.csv` (1.402 registros de autoria com afiliação, município, UF e região).
   - `txt/2012..2026/*.txt` (380 arquivos de texto extraídos dos artigos completos).
-  - `validacao_temas_manual.csv` (150 artigos anotados manualmente pelo grupo em 3 rodadas de validação: `1_ajuste`, `2_teste` e `3_final`).
+  - `validacao_temas_manual.csv` (150 artigos anotados manualmente pelo grupo em 3 rodadas de validação: `1_ajuste`, `2_ajuste` e `3_final`).
 
 ## 2. Registro de ampliação (Fase 2 — Storytelling com dados)
 - **Houve ampliação externa da base?** Não.

@@ -12,7 +12,7 @@
 | `artigos.csv` | `data/raw/` | 380 | Metadados dos trabalhos (`id_artigo`, `titulo`, `ano`). |
 | `autores.csv` | `data/raw/` | 1.402 | Autores e afiliações (`id_artigo`, `ordem`, `posicao`, `autor`, `instituicao`, `regiao`, `municipio`, `uf`). |
 | `txt/<ano>/<id>.txt` | `data/raw/` | 380 | Texto integral extraído dos PDFs dos anais (2012–2026). |
-| `validacao_temas_manual.csv` | `data/raw/` | 150 | Amostras anotadas manualmente (`1_ajuste`, `2_teste`, `3_final`) para validar a classificação temática por regras. |
+| `validacao_temas_manual.csv` | `data/raw/` | 150 | Amostras anotadas manualmente (`1_ajuste`, `2_ajuste`, `3_final`) para validar a classificação temática por regras. |
 | `artigos_tratados.csv` | `data/processed/` | 378 | Artigos válidos com temas, colaboração, participação regional e variáveis textuais. |
 | `autores_tratados.csv` | `data/processed/` | 1.398 | Autorias válidas com instituição padronizada e região consolidada. |
 | `base_modelagem.csv` | `data/processed/` | 378 | Matriz pronta para modelagem supervisionada e agrupamento (`tem_fora_sudeste` + 16 features sem vazamento). |
