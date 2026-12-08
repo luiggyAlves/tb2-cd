@@ -3,7 +3,7 @@
 - **Duração alvo:** cerca de 5 minutos (aproximadamente 680 palavras faladas em ritmo natural de ~135 palavras/min)
 - **Estrutura:** 12 slides cobrindo integralmente os 4 atos da especificação (Contexto, Tensão, Resolução com modelo supervisionado e Desfecho com ações e limitações)
 - **Público / Persona:** Helena, coordenadora da próxima edição do BraSNAM (perfil não técnico em ciência de dados; tempo e orçamento limitados na comissão organizadora; precisa decidir onde investir esforços de divulgação, convites, bolsas e chamadas colaborativas para tornar o evento realmente nacional)
-- **Visuais:** Todos os 6 gráficos limpos gerados em `notebooks/02_modelagem.ipynb` (célula 13) e salvos em `figures/`, combinados com slides curtos de apoio (sem código, sem tabelas cruas e sem nomes de autores individuais)
+- **Visuais:** Todos os 8 gráficos limpos gerados em `notebooks/02_modelagem.ipynb` (célula 13) e salvos em `figures/`, combinados com slides curtos de apoio (sem código, sem tabelas cruas e sem nomes de autores individuais)
 - **Áudio:** Apenas 1 narrador (câmera opcional no canto); música de fundo opcional somente livre de direitos (ex.: Biblioteca de Áudio do YouTube); legendas recomendadas.
 
 ---
@@ -82,10 +82,10 @@
 
 ## Slide 8: Segunda Pista: A Tensão dos Temas (`2:42 a 3:10`)
 
-**Tela:** `figures/fig04_temas_e_concentracao.png`
+**Tela:** `figures/fig04a_temas_brasnam.png`, `figures/fig04b_temas_sudeste.png` e `figures/fig04c_temas_fora_sudeste.png` em sequência
 
 **Narração:**
-> Classificamos também dez grandes temas, com 92% de acerto na checagem manual. Os temas que mais cresceram, Política e eleições e Saúde, têm só 25% a 26% de participação fora do Sudeste. Já Educação chega a 67%, mas perdeu espaço recentemente. A agenda cresceu justamente onde outras regiões aparecem menos.
+> Por fim, buscamos entender se o tema possui alguma relação com a autoria dos artigos. No BraSNAM como um todo, além de métodos sem tema aplicado, lideram Ciência, Política, Sociedade, Saúde e Cultura. Mas, quando separamos por região, o contraste aparece: no Sudeste, Política e Saúde ganham mais peso, enquanto Educação cai lá para baixo, com apenas 2,7%. Já fora do Sudeste acontece o oposto: Sociedade e Educação sobem ao topo, com Educação chegando a 9,5%, enquanto Saúde e Desinformação recuam. Ou seja, tanto a colaboração quanto o tema carregam pistas claras de onde vêm as pesquisas.
 
 ---
 
@@ -135,7 +135,7 @@
 
 ## Checklist rápido antes de subir no YouTube
 - [ ] Conferir que **nenhum trecho de código ou tabela crua** aparece na tela.
-- [ ] Usar apenas os 6 gráficos limpos de `figures/` e slides com tópicos curtos (sem nomes de autores individuais).
+- [ ] Usar apenas os 8 gráficos limpos de `figures/` e slides com tópicos curtos (sem nomes de autores individuais).
 - [ ] Revisar se a duração ficou próxima de 5 minutos (4:30 a 5:30).
 - [ ] Publicar como **Não listado** no YouTube e colar o link na Seção 1 do `relatorio.md`.
 - [ ] Ativar/revisar legendas em português.
