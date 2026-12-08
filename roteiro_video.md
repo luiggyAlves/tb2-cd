@@ -67,7 +67,7 @@
 **Tela:** `figures/fig02_desigualdade_regioes.png`
 
 **Narração:**
-> Por artigo, esse quadro se confirma. Sessenta e quatro por cento são feitos só no Sudeste, liderados por Minas Gerais, Rio de Janeiro e São Paulo. Apenas um em cada três, 33%, inclui algum autor de fora. Norte, Centro-Oeste e Sul ficam entre 4% e 6% cada, e cinco estados nunca publicaram: Amapá, Rondônia, Roraima, Rio Grande do Norte e Sergipe.
+> Por artigo, esse quadro se confirma. Sessenta e quatro por cento são feitos só no Sudeste, liderados por Minas Gerais, Rio de Janeiro e São Paulo. Apenas um em cada três, 33%, inclui algum autor de fora. Exclusivamente do Norte, Centro-Oeste e Sul ficam apenas 3% a 4% cada, e cinco estados nunca publicaram: Amapá, Rondônia, Roraima, Rio Grande do Norte e Sergipe.
 
 ---
 
